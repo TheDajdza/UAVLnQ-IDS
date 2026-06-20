@@ -1,6 +1,5 @@
 # UAVLnQ-IDS
 Compilation of scripts used to run the UAVLnQ IDS based on Federated Learning
-Here is the text formatted as a standard GitHub `README.md` section:
 
 ---
 
