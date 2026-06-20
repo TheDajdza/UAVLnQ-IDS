@@ -9,6 +9,13 @@ To run the model scripts, ensure you have configured the paths pointing to your 
 
 ### Prerequisites & Execution
 
+* **Log Generation:** If you do not have existing logs, you can generate them by running the simulation script:
+```bash
+python simulation.py
+
+```
+
+
 * **Network Data Models:** If you are running models that require network data, you must first generate the dataset by executing:
 ```bash
 python extract_and_fuse.py
